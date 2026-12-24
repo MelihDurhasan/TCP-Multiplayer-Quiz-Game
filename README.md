@@ -155,6 +155,19 @@ Server → Client messages:
 
 ---
 
+## Contributions
+
+This was a two-person project. [Umut Köprülü](https://github.com/UmutKoprulu) and [Melih Durhasan](https://github.com/MelihDurhasan) worked on it together and shared the work equally across:
+
+- Server and game logic
+- Client application
+- Communication protocol
+- Tkinter interfaces
+
+The original code was uploaded from Umut's account, so the commit history does not reflect how the work was shared.
+
+---
+
 ## Original Repository
 
 https://github.com/UmutKoprulu/TCP-Multiplayer-Quiz-Game
