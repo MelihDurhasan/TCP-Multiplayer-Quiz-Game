@@ -229,13 +229,13 @@ def start_game():
 
     send_scoreboard()  # initial scoreboard
 
+    # 0 means "use every question in the file once"
+    if n == 0:
+        n = len(all_questions)
+
     questions.clear()
-    i = 0
-    while n == 0 or len(questions) < n:
+    for i in range(n):
         questions.append(all_questions[i % len(all_questions)])
-        i += 1
-        if n != 0 and len(questions) == n:
-            break
 
     random.shuffle(questions)
 

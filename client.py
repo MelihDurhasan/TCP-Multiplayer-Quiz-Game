@@ -6,7 +6,7 @@ from tkinter import messagebox
 # Global
 sock = None
 connected = False
-question_active = False,
+question_active = False
 
 # Network
 def listen():

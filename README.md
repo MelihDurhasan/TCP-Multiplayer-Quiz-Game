@@ -94,7 +94,7 @@ Then in the server interface:
 2. Provide the full path of the quiz file (`quiz_qa.txt`)
 3. Click **Load Quiz**
 4. Click **Start Server**
-5. Set number of questions
+5. Set number of questions (`0` uses every question in the file once)
 6. Click **Start Game**
 
 At least **two players** are required to start the game.
@@ -152,6 +152,12 @@ Server → Client messages:
 - Custom communication protocol design
 - Real-time multiplayer application logic
 - GUI development with Tkinter
+
+---
+
+## Original Repository
+
+https://github.com/UmutKoprulu/TCP-Multiplayer-Quiz-Game
 
 ---
 
